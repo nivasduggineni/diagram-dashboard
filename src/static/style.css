@@ -1,0 +1,50 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f5f6fa;
+}
+
+.dashboard {
+  padding: 20px;
+}
+
+.upload-box {
+  padding: 15px;
+  border: 2px dashed #ccc;
+  background: white;
+  margin-bottom: 20px;
+}
+
+.layout {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.viewer {
+  flex: 2;
+  background: white;
+  padding: 15px;
+  border-radius: 6px;
+}
+
+.sidebar {
+  flex: 1;
+  background: white;
+  padding: 15px;
+  border-radius: 6px;
+}
+
+.component {
+  border: 1px solid #ddd;
+  padding: 10px;
+  margin-bottom: 8px;
+  cursor: pointer;
+}
+
+.component:hover {
+  background: #f1f1f1;
+}
+
+.selected {
+  background: #dbeafe;
+}
